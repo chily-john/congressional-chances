@@ -37,7 +37,7 @@
     "f1": 0.8914047640612264,
     "precision": 0.8640913081650571,
     "recall": 0.9205013093901983,
-    "roc_auc": 0.8786531786234345
+    "roc_auc": 0.8752232484138096
   },
   "model_available": true,
   "model_type": "sklearn_logistic_regression",
