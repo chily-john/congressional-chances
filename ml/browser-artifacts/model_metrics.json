@@ -27,17 +27,17 @@
   "generated_by": "ml/pipeline/stages/export_model.py",
   "is_sample": false,
   "metrics": {
-    "accuracy": 0.8289286729184427,
+    "accuracy": 0.828936170212766,
     "confusion_matrix": {
-      "false_negative": 423,
-      "false_positive": 781,
-      "true_negative": 906,
-      "true_positive": 4928
+      "false_negative": 422,
+      "false_positive": 784,
+      "true_negative": 907,
+      "true_positive": 4937
     },
-    "f1": 0.8911392405063291,
-    "precision": 0.8631984585741811,
-    "recall": 0.920949355260699,
-    "roc_auc": 0.874566210748768
+    "f1": 0.8911552346570397,
+    "precision": 0.8629610208005594,
+    "recall": 0.9212539652920321,
+    "roc_auc": 0.8765719506218724
   },
   "model_available": true,
   "model_type": "sklearn_logistic_regression",
@@ -69,24 +69,24 @@
     ],
     "quantiles": {
       "0.33": 0.7150000000000001,
-      "0.67": 0.7948264150943396
+      "0.67": 0.7948188679245283
     },
     "source": "training_data_quantiles",
     "thresholds": {
-      "high_min": 0.7948264150943396,
+      "high_min": 0.7948188679245283,
       "moderate_min": 0.7150000000000001
     }
   },
   "split_column": "split",
   "target_column": "roll_call_passed",
   "test_class_balance": {
-    "0": 1687,
-    "1": 5351
+    "0": 1691,
+    "1": 5359
   },
-  "test_rows": 7038,
+  "test_rows": 7050,
   "train_class_balance": {
-    "0": 9214,
-    "1": 18938
+    "0": 9222,
+    "1": 18977
   },
-  "training_rows": 28152
+  "training_rows": 28199
 }
